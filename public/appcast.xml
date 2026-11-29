@@ -3,41 +3,17 @@
   <channel>
     <title>Quite Handy</title>
     <item>
-      <title>Quite Handy 2.4</title>
-      <pubDate>Thu, 26 Nov 2026 13:22:24 +0000</pubDate>
-      <sparkle:version>202611261419</sparkle:version>
-      <sparkle:shortVersionString>2.4</sparkle:shortVersionString>
+      <title>Quite Handy 2.4.1</title>
+      <pubDate>Sun, 29 Nov 2026 10:56:19 +0000</pubDate>
+      <sparkle:version>202611291153</sparkle:version>
+      <sparkle:shortVersionString>2.4.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h3>New</h3>
+      <description><![CDATA[<h3>Fixes</h3>
 <ul>
-<li>Color Picker: The exact color under the pointer, copied with a click as Hex, RGB or HSL. Swipe up to measure a larger area: Its average, minimum &amp; maximum color and the contrast between them, checked against WCAG AA or AAA. Click to pin it and copy any value. Turn it on in Settings › Color Picker</li>
-<li>Keystrokes in screencasts: The keys &amp; shortcuts you press appear as keycaps in the recording. Move and resize them like the webcam</li>
-<li>5 sec countdown for screencasts: Big numbers in the middle of the screen before recording starts, so you can set the scene</li>
-<li>Textbox grows as you write and the first Return sets its width</li>
-<li>Drag a whiteboard's Save button anywhere to drop the whiteboard there as a PNG file</li>
-</ul>
-<h3>Improved</h3>
-<ul>
-<li>Screencast bar: Start &amp; stop with ⌥⌘1, Keystrokes &amp; Countdown in its options menu</li>
-<li>Restore last sessions: Show screenshots Off, Dimmed or Opaque. Dimmed evens out light &amp; dark screens, and the chosen session shows fully</li>
-<li>Pointers without a stick trail softly behind the pointer instead of wobbling</li>
-<li>Screenshots: Press ⌃W while a screenshot's preview still shows to draw on it on a whiteboard</li>
-<li>Drop a pointer file on a tool in Settings to give that tool the pointer</li>
-<li>Marker: Swipe up/down to change its size, left/right to change its opacity</li>
-<li>Placed emojis &amp; numbers are easier to grab</li>
-<li>The stripes over an emoji follow its shape</li>
-<li>The flashlight's ring grows with its size, and the color grid's pipette has the toolbar's glass</li>
-<li>Tool settings open &amp; close without fading</li>
-</ul>
-<h3>Fixes</h3>
-<ul>
-<li>Restored sessions show every line as it was drawn, without a fill it never had</li>
-<li>Esc and a right-click end the color grid's pipette at once, every time</li>
-<li>Scrolling screenshot: Retry starts over with the same area, without a flicker</li>
-<li>And several smaller fixes</li>
+<li>Drawing no longer stutters on large scaled screens, such as a 4K display set to look like 3008 × 1692</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/esreverse/quitehandy-website/releases/download/quitehandy-v2.4/QuiteHandy-2.4.dmg"
-                 type="application/octet-stream" sparkle:edSignature="M2W3YJDlIz3fQyfMbq8j8DdCmwiAfV8fKh1+O4OFMA0JWvUxaN0k+iVeL18JybPvz2DA6tirmZv5RHmzFaXDBg==" length="66392159" />
+      <enclosure url="https://github.com/esreverse/quitehandy-website/releases/download/quitehandy-v2.4.1/QuiteHandy-2.4.1.dmg"
+                 type="application/octet-stream" sparkle:edSignature="l2INzwhSgveqSCfP+Uy+kMN3lWtstg2NpzIZYzbCt8jvFvqixCw/9sVNZLBLJ6tHsrbMqKTPo4XqrwLuVMWABw==" length="66391800" />
     </item>
   </channel>
 </rss>

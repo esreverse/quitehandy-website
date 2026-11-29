@@ -5,6 +5,15 @@ so write it for people using the app.
 
 
 
+## 2.4.1
+
+
+### Fixes
+
+- Drawing no longer stutters on large scaled screens, such as a 4K display set to look like 3008 × 1692
+
+
+
 ## 2.4
 
 
