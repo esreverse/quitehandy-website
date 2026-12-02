@@ -1,6 +1,6 @@
 # quitehandy-website
 
-Website of the Mac app Quite Handy, served by GitHub Pages at https://quitehandy.app.
+Website of the Mac app Quite Handy, served by Cloudflare Pages at https://quitehandy.app (it builds every push to `main`).
 
 - `/` – the product page
 - `/download` – always the newest DMG (from `src/data/quitehandy-release.json`)
