@@ -667,6 +667,11 @@ const hands: HandChoice[] = await Promise.all(
     width: 64px;
   }
 
+  /* While a dialog or the screenshots are open: behind them (they are at z-index 2), not on top. */
+  :global(html:has([data-dialog]:not([hidden]))) .home-link {
+    z-index: 1;
+  }
+
   @media (max-width: 767px) {
     .home-link {
       top: 32px;
