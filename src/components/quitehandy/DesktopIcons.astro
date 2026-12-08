@@ -2,7 +2,7 @@
 /**
  * 1-bit desktop icons in the spirit of the classic Mac desktop.
  * Drawn here on a 32 × 32 pixel grid (no original Apple artwork).
- * "GitHub" and "LinkedIn" are links; "Screenshots" and "Hands" open dialogs.
+ * "LinkedIn" is a link; "Screenshots" and "Hands" open dialogs.
  */
 type Kind = 'disk' | 'folder' | 'document' | 'trash' | 'globe';
 
@@ -24,18 +24,10 @@ type Icon = {
 const icons: Icon[] = [
   { kind: 'disk', label: 'Macintosh HD', side: 'left', slot: 0 },
   {
-    kind: 'document',
-    label: 'GitHub',
-    side: 'left',
-    slot: 1,
-    href: 'https://github.com/esreverse/quitehandy-app',
-    name: 'Quite Handy on GitHub',
-  },
-  {
     kind: 'globe',
     label: 'LinkedIn',
     side: 'left',
-    slot: 2,
+    slot: 1,
     href: 'https://www.linkedin.com/in/eric-singhartinger/',
     name: 'Eric Singhartinger on LinkedIn',
   },
