@@ -351,7 +351,9 @@ const hands: HandChoice[] = await Promise.all(
     trailer.dataset.state = 'playing';
     const start = () => {
       const YT = (window as any).YT;
+      // youtube-nocookie.com: YouTube's privacy-enhanced mode, no tracking cookies for the player
       new YT.Player(spot, {
+        host: 'https://www.youtube-nocookie.com',
         videoId: trailer.dataset.video,
         width: '100%',
         height: '100%',
