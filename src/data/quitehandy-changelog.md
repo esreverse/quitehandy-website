@@ -5,6 +5,56 @@ so write it for people using the app.
 
 
 
+## 2.5
+
+
+### New
+
+- 52 Pro Tips! Short videos for every tool you use, in Settings › Pro Tips. They download only when you turn them on
+- Raycast & Alfred: Run every command of the menu from your launcher, or search a pointer by its name and scribble with it until you restore your tools
+- Text formatting: ⌘B, ⌘I, ⌘U & ⌘⇧X for bold, italic, underlined & struck through text. Start a line with - or 1. for a list
+- Swipe or scroll to change size: Turn it off for any tool, and scrolling reaches the app below while you scribble
+- Hold a tool's shortcut: Use that tool only while you hold it, then your tool before is back
+- Edit by hover: Move or resize numbers, emoji & texts right away with their own tool, and recolor numbers & texts
+- Growing textbox: Return sets the width of the line you are on, and when you are done it fits its longest line
+- Clicks in screencasts: Every click shows as a growing ring, gray with the Mac's pointer and in your tool's color when you click without drawing in Quite Handy. Turn it on in Settings › Screencasts or in the recording bar's options
+
+
+### Improved
+
+- Switch tools by hotkey with the toolbar away: The new tool's color rises from under the pointer, as it does when you switch colors
+- Toolbar with hotkey: It shows after you hold the key a moment, so passing through it on the way to another shortcut no longer flashes it
+- Toolbar with hotkey: Let go over the + to open the color or emoji picker right there
+- Color grid: Small dots mark the colors of the Vivid & Pastel palettes
+- Flashlight: Its shortcut ends the session from the flashlight, also when you came from Scribble
+- Whiteboards turn off while Scribble is off, with their shortcuts and buttons, and their keys are free for other shortcuts meanwhile
+- Screenshots: Hold Space while you drag to move the area, with a second loupe on its other corner
+- Screencasts: Minimum window size is 80 × 80 px. If you pick smaller, picking is restarted, if you click, fullscreen is selected
+- Stamps: Numbers & emoji in the same three sizes, and an emoji's circle grows with it
+- Keystrokes in screencasts: Every key shows, Quite Handy's own shortcuts too, and keys you held go the moment you let go
+- Settings: ⌘C & ⌘V copy or paste the hex code of the color under the pointer
+- Screenshots during a screencast leave out the webcam, the keystrokes & the area's frame
+- Screencasts show the emoji & color pickers and the pen's size & opacity as you change them
+- New default shortcuts: Screencast ⇧⌘1, Color Picker ⌥⌘2 & Text Picker ⇧⌘2
+- Screenshot shortcuts: Turn off macOS's own, then use the recommended ⇧⌘3 to ⇧⌘7 with one click in Settings › Shortcuts
+- Settings cog in the bottom right corner: Only shows without a Dock or menu bar icon. ⌘, opens Settings anytime while Quite Handy is on
+
+
+### Fixes
+
+- Screenshots & screencasts start right away again when your screens change often, as with HDR video on a built-in display
+- Copy & Save by shortcut while you write a text: The text is in the picture
+- Settings: The switch at the top shows each page's state at once, without sliding
+- Text on a whiteboard: Its handles show past the board's edge while you write, always above the text
+- Screencasts: Retry keeps the keystrokes where you put them
+- Picking a window during a screencast shades the whole window
+- Color keys over a number or a text reach your own colors, also past white
+- Emoji keys over an emoji switch the tool's emoji, never the emoji you point at
+- Flashlight: The glass ring has its full edge all the way around
+- Sharp edges on standard screens: The toolbar, pickers & buttons on the screen without a dark rim around them
+
+
+
 ## 2.4.1
 
 

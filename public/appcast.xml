@@ -3,17 +3,56 @@
   <channel>
     <title>Quite Handy</title>
     <item>
-      <title>Quite Handy 2.4.1</title>
-      <pubDate>Sun, 29 Nov 2026 10:56:19 +0000</pubDate>
-      <sparkle:version>202611291153</sparkle:version>
-      <sparkle:shortVersionString>2.4.1</sparkle:shortVersionString>
+      <title>Quite Handy 2.5</title>
+      <pubDate>Tue, 15 Dec 2026 10:55:49 +0000</pubDate>
+      <sparkle:version>202612151151</sparkle:version>
+      <sparkle:shortVersionString>2.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h3>Fixes</h3>
+      <description><![CDATA[<h3>New</h3>
 <ul>
-<li>Drawing no longer stutters on large scaled screens, such as a 4K display set to look like 3008 × 1692</li>
+<li>52 Pro Tips! Short videos for every tool you use, in Settings › Pro Tips. They download only when you turn them on</li>
+<li>Raycast &amp; Alfred: Run every command of the menu from your launcher, or search a pointer by its name and scribble with it until you restore your tools</li>
+<li>Text formatting: ⌘B, ⌘I, ⌘U &amp; ⌘⇧X for bold, italic, underlined &amp; struck through text. Start a line with - or 1. for a list</li>
+<li>Swipe or scroll to change size: Turn it off for any tool, and scrolling reaches the app below while you scribble</li>
+<li>Hold a tool's shortcut: Use that tool only while you hold it, then your tool before is back</li>
+<li>Edit by hover: Move or resize numbers, emoji &amp; texts right away with their own tool, and recolor numbers &amp; texts</li>
+<li>Growing textbox: Return sets the width of the line you are on, and when you are done it fits its longest line</li>
+<li>Clicks in screencasts: Every click shows as a growing ring, gray with the Mac's pointer and in your tool's color when you click without drawing in Quite Handy. Turn it on in Settings › Screencasts or in the recording bar's options</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>Switch tools by hotkey with the toolbar away: The new tool's color rises from under the pointer, as it does when you switch colors</li>
+<li>Toolbar with hotkey: It shows after you hold the key a moment, so passing through it on the way to another shortcut no longer flashes it</li>
+<li>Toolbar with hotkey: Let go over the + to open the color or emoji picker right there</li>
+<li>Color grid: Small dots mark the colors of the Vivid &amp; Pastel palettes</li>
+<li>Flashlight: Its shortcut ends the session from the flashlight, also when you came from Scribble</li>
+<li>Whiteboards turn off while Scribble is off, with their shortcuts and buttons, and their keys are free for other shortcuts meanwhile</li>
+<li>Screenshots: Hold Space while you drag to move the area, with a second loupe on its other corner</li>
+<li>Screencasts: Minimum window size is 80 × 80 px. If you pick smaller, picking is restarted, if you click, fullscreen is selected</li>
+<li>Stamps: Numbers &amp; emoji in the same three sizes, and an emoji's circle grows with it</li>
+<li>Keystrokes in screencasts: Every key shows, Quite Handy's own shortcuts too, and keys you held go the moment you let go</li>
+<li>Settings: ⌘C &amp; ⌘V copy or paste the hex code of the color under the pointer</li>
+<li>Screenshots during a screencast leave out the webcam, the keystrokes &amp; the area's frame</li>
+<li>Screencasts show the emoji &amp; color pickers and the pen's size &amp; opacity as you change them</li>
+<li>New default shortcuts: Screencast ⇧⌘1, Color Picker ⌥⌘2 &amp; Text Picker ⇧⌘2</li>
+<li>Screenshot shortcuts: Turn off macOS's own, then use the recommended ⇧⌘3 to ⇧⌘7 with one click in Settings › Shortcuts</li>
+<li>Settings cog in the bottom right corner: Only shows without a Dock or menu bar icon. ⌘, opens Settings anytime while Quite Handy is on</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Screenshots &amp; screencasts start right away again when your screens change often, as with HDR video on a built-in display</li>
+<li>Copy &amp; Save by shortcut while you write a text: The text is in the picture</li>
+<li>Settings: The switch at the top shows each page's state at once, without sliding</li>
+<li>Text on a whiteboard: Its handles show past the board's edge while you write, always above the text</li>
+<li>Screencasts: Retry keeps the keystrokes where you put them</li>
+<li>Picking a window during a screencast shades the whole window</li>
+<li>Color keys over a number or a text reach your own colors, also past white</li>
+<li>Emoji keys over an emoji switch the tool's emoji, never the emoji you point at</li>
+<li>Flashlight: The glass ring has its full edge all the way around</li>
+<li>Sharp edges on standard screens: The toolbar, pickers &amp; buttons on the screen without a dark rim around them</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/esreverse/quitehandy-website/releases/download/quitehandy-v2.4.1/QuiteHandy-2.4.1.dmg"
-                 type="application/octet-stream" sparkle:edSignature="l2INzwhSgveqSCfP+Uy+kMN3lWtstg2NpzIZYzbCt8jvFvqixCw/9sVNZLBLJ6tHsrbMqKTPo4XqrwLuVMWABw==" length="66391800" />
+      <enclosure url="https://github.com/esreverse/quitehandy-website/releases/download/quitehandy-v2.5/QuiteHandy-2.5-update.dmg"
+                 type="application/octet-stream" sparkle:edSignature="01/7eeYzp7ll1evXmqUj0hHkSnFB4oJpX20rThyC14PhWmkdwAMuzJMe5y7ElOeCKRiH6VISJmdFwPdBFhDCDQ==" length="67673828" />
     </item>
   </channel>
 </rss>
