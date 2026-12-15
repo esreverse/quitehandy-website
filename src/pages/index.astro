@@ -346,38 +346,18 @@ const hands: HandChoice[] = await Promise.all(
 </Base>
 
 <script>
-  // The trailer: a click swaps the thumbnail for YouTube's player, playing, captions off
-  // (YouTube turns them on by itself depending on the viewer's settings and language).
+  // The trailer: a click swaps the thumbnail for YouTube's player, playing. Embedded directly from
+  // youtube-nocookie.com (privacy-enhanced mode), without YouTube's player script: that one comes from
+  // youtube.com and sets its cookies.
   const trailer = document.querySelector<HTMLButtonElement>('.trailer');
   trailer?.addEventListener('click', () => {
-    const spot = document.createElement('div');
-    trailer.replaceChildren(spot);
+    const player = document.createElement('iframe');
+    player.title = 'Quite Handy trailer';
+    player.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+    player.allowFullscreen = true;
+    player.src = `https://www.youtube-nocookie.com/embed/${trailer.dataset.video}?autoplay=1&rel=0&playsinline=1`;
+    trailer.replaceChildren(player);
     trailer.dataset.state = 'playing';
-    const start = () => {
-      const YT = (window as any).YT;
-      // youtube-nocookie.com: YouTube's privacy-enhanced mode, no tracking cookies for the player
-      new YT.Player(spot, {
-        host: 'https://www.youtube-nocookie.com',
-        videoId: trailer.dataset.video,
-        width: '100%',
-        height: '100%',
-        playerVars: { autoplay: 1, rel: 0, playsinline: 1, cc_load_policy: 0 },
-        events: {
-          onReady: (e: any) => e.target.playVideo(),
-          onStateChange: (e: any) => {
-            if (e.data === 1) e.target.unloadModule('captions');
-          },
-        },
-      });
-    };
-    if ((window as any).YT?.Player) {
-      start();
-    } else {
-      (window as any).onYouTubeIframeAPIReady = start;
-      const api = document.createElement('script');
-      api.src = 'https://www.youtube.com/iframe_api';
-      document.head.append(api);
-    }
   }, { once: true });
 </script>
 
