@@ -11,7 +11,8 @@ import type { GetImageResult } from 'astro';
 
 interface Shot {
   title: string;
-  text: string;
+  /** left out for the onboarding: its screens explain themselves */
+  text?: string;
   light: GetImageResult;
   dark: GetImageResult;
 }
@@ -55,7 +56,7 @@ const { id, shots, width, height } = Astro.props;
             />
           </picture>
           <figcaption>
-            <strong>{title}:</strong> {text}
+            <strong>{text ? `${title}:` : title}</strong> {text}
             <span class="viewer__count">
               {i + 1} / {shots.length}
             </span>
