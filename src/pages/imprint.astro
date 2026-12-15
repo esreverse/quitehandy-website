@@ -9,24 +9,23 @@ import Base from '../layouts/Base.astro';
   icons={{ favicon: '/icons/quitehandy-favicon-black-64.png', faviconDark: '/icons/quitehandy-favicon-gray-64.png', appleTouch: '/icons/quitehandy-180.png' }}
 >
   <main class="legal">
-    <p><a href="/">← Quite Handy</a></p>
     <h1>Imprint &amp; Privacy</h1>
-    <h2>Who Runs This Site</h2>
+    <h2>Imprint</h2>
     <p>Eric Singhartinger, freelance experience designer, Germany</p>
     <ul>
       <li>Email: <a href="mailto:eric@esreverse.com">eric@esreverse.com</a></li>
       <li>LinkedIn: <a href="https://www.linkedin.com/in/eric-singhartinger/">linkedin.com/in/eric-singhartinger</a></li>
     </ul>
     <p>I am responsible for the content of quitehandy.app and the Quite Handy app and for the personal data described below.</p>
-    <h2>Privacy: The App</h2>
+    <h2>Privacy: The app</h2>
     <p>The short version: Quite Handy has no account, no analytics and no ads. Your drawings, screenshots, recordings and settings stay on your Mac. I never see them.</p>
     <h3>Updates and Pro Tips</h3>
     <p>The app checks quitehandy.app for updates and loads updates and Pro Tips from GitHub. As with any download, Cloudflare and GitHub receive your IP address. You can turn off automatic updates in Settings. The legal basis is my legitimate interest in keeping the app safe and up to date (Art. 6 (1) (f) GDPR).</p>
     <h3>Permissions</h3>
     <p>macOS asks before the app can record the screen or use the camera and microphone. They are used only for the features you start, and the results are saved on your Mac.</p>
-    <h3>Problem Reports</h3>
+    <h3>Problem reports</h3>
     <p>A problem report is created only when you start one. It is copied to your clipboard and never sent automatically. If you email it to me, I use it to fix the problem and delete it afterwards.</p>
-    <h2>Privacy: The Website</h2>
+    <h2>Privacy: The website</h2>
     <p>The short version: No cookies and no analytics of my own.</p>
     <h3>Hosting</h3>
     <p>The site is hosted by Cloudflare, Inc., USA. To deliver a page and to protect it from attacks, the host processes your IP address, the time, the page you open and your browser type. The legal basis is my legitimate interest in a working and secure site (Art. 6 (1) (f) GDPR). Data may be processed in the USA. Details: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></p>
@@ -34,12 +33,12 @@ import Base from '../layouts/Base.astro';
     <p>The app is downloaded from GitHub, which receives your IP address. Details: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a></p>
     <h3>Trailer</h3>
     <p>The trailer is a YouTube video. It loads only when you click it. Google then receives your IP address and may store data in your browser. The legal basis is your consent, given with the click (Art. 6 (1) (a) GDPR). Details: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
-    <h3>If You Contact Me</h3>
+    <h3>If you contact me</h3>
     <p>If you write to me, I use your message and contact details to answer you (Art. 6 (1) (b) or (f) GDPR). I delete them once they are no longer needed, unless the law requires me to keep them.</p>
     <h2>Your Rights</h2>
     <p>You can ask me which data I hold about you and have it corrected, deleted, restricted or handed over. You can object to any processing that is based on legitimate interest. An email is enough.</p>
     <p>You can also complain to a data protection authority. The one responsible for me is the Bavarian State Office for Data Protection Supervision (BayLDA): <a href="https://www.lda.bayern.de">lda.bayern.de</a></p>
-    <p>Last updated: December 2026</p>
+    <p class="legal__updated">Last updated: December 2026</p>
   </main>
 </Base>
 
@@ -53,7 +52,6 @@ import Base from '../layouts/Base.astro';
   }
 
   .legal h1 {
-    margin-block: 48px 0;
     font-size: 2.25rem;
     line-height: 1.2;
   }
@@ -77,6 +75,12 @@ import Base from '../layouts/Base.astro';
 
   .legal ul {
     padding-left: 20px;
+  }
+
+  .legal .legal__updated {
+    margin-top: 64px;
+    color: rgb(0 0 0 / 0.6);
+    font-size: 0.75rem; /* 12px */
   }
 
   .legal a {
